@@ -1,6 +1,6 @@
-###this is android application for show RecyclerView and CardView.
+  # this is android application for show RecyclerView and CardView.
 
-##what do you need to run this app
+   ## what do you need to run this app
 
- * #appJDR
- * #android studio1
+    ### appJDR
+    ### android studio1
