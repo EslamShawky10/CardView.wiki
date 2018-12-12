@@ -2,5 +2,5 @@
 
    ## what do you need to run this app
 
-    ### appJDR
-    ### android studio1
+        * appJDR
+       * android studio
